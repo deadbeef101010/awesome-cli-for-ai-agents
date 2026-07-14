@@ -162,6 +162,7 @@ This list focuses on **tools that agents call**, not the agents themselves. When
 - [files-to-prompt](https://github.com/simonw/files-to-prompt) - Concatenate files into a single prompt. Adds file paths and separators. Extension filters, `.gitignore` integration. Markdown and Claude XML output formats. `Agent-First`
 - [llm](https://github.com/simonw/llm) - Interact with any LLM (OpenAI, Anthropic, Google, local) from the CLI. Logs everything to SQLite. Plugins, templates, tool use. Agents can use this for sub-LLM calls. `JSON`
 - [mcp2cli](https://github.com/knowsuchagency/mcp2cli) - Turn any MCP server or OpenAPI spec into a CLI at runtime with zero codegen. `--list` and `--help` flags for tool discovery. Saves 96-99% of tokens vs native tool-schema injection. Supports OAuth and spec caching. `JSON` `Agent-First`
+- [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Expose a restricted local agent or automation as a keyed trusted-LAN capability that another coding agent can invoke with `relay ask --json`; validates expected-agent responses, returns meaningful exit codes, and keeps publisher source and credentials local. `JSON` `Agent-First`
 - [ttok](https://github.com/simonw/ttok) - Count and truncate text by tokens. `cat file.txt | ttok` for count, `cat file.txt | ttok -t 100` for truncation. Useful for agents managing context windows.
 
 ## System Information & Benchmarking
