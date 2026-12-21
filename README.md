@@ -49,6 +49,7 @@ This list focuses on **tools that agents call**, not the agents themselves. When
 - [tree-sitter CLI](https://github.com/tree-sitter/tree-sitter) - Incremental parsing system. `tree-sitter parse` outputs S-expression ASTs. `tree-sitter query` for pattern matching across languages.
 - [tokei](https://github.com/XAMPPRocky/tokei) - Counts lines of code, comments, and blanks across 150+ languages. `--output json` (also YAML, CBOR). `JSON`
 - [difftastic](https://github.com/Wilfred/difftastic) - Structural diff that compares files by AST, not line-by-line. `--display json` for structured diff data. Supports 30+ languages. `JSON`
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Data Processing & Structured Output
 
